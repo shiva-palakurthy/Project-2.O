@@ -1,0 +1,29 @@
+.harivillu-header-log{
+height:67.09px;
+width:149.97px;
+}
+.Header-harivillu-container{
+display: flex;
+
+}
+div{
+display: flex;
+}
+ul{
+display: flex;
+font-size:30px;
+list-style-type:none;
+}
+.harivillu-header-my-button{
+border: none;
+width:171.33px;
+height:43.19px;
+text-align: center;
+background-color: orange;
+cursor:pointer;
+margin:10px;
+}
+.main-class-image-harivillu{
+height:740px;
+width:1351px;
+}
